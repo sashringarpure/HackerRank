@@ -16,7 +16,7 @@ import java.util.*;
 // Since this is a 2D array, we need to call the Array List methods twice to access the elements.
 // We need to call Arrays.asList to support the conversion from integer to Integer.
 
-public class NeetCodeMergeIntervals {
+public class NeetCodeIntervalsMerge {
         public static void main(String args[]) {
             //int[][] intervals = {{1,3}, {1,5}, {6,7}};
             int[][] intervals = {{1,2}, {2,3}};

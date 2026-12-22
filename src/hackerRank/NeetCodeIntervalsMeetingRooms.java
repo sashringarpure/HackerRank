@@ -2,7 +2,7 @@ package hackerRank;
 
 import java.util.*;
 
-public class NeetCodeMeetingRoomsIntervals {
+public class NeetCodeIntervalsMeetingRooms {
     public static void main(String args[]) {
         List<List<Integer>> result = new ArrayList<>();
         //Meeting Rooms exercise
