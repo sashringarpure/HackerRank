@@ -27,6 +27,9 @@ public class NeetCodeIntervalsIncludeQuery {
         // Query points to check - for each point, find the smallest interval containing it
         int[] queries = {2, 3, 1, 7, 6, 8};
 
+        // Map to store the original index of each query for output ordering
+        HashMap<Integer, Integer> tempResult = new HashMap<>();
+
         // Store the result: size of smallest interval for each query (in original query order after sorting)
         ArrayList<Integer> result = new ArrayList<>();
 
@@ -69,8 +72,13 @@ public class NeetCodeIntervalsIncludeQuery {
             // Phase 3: Answer the query
             // If heap is empty: no interval contains this query point, return -1
             // Otherwise: return the size of the smallest valid interval (top of min-heap)
-            result.add(pq.isEmpty() ? -1 : pq.peek()[0]);
+            tempResult.put(i, pq.isEmpty() ? -1 : pq.peek()[0]);
+            //result.add(pq.isEmpty() ? -1 : pq.peek()[0]);
             }
+
+        for (int i : queries) {
+            result.add(tempResult.get(i));
+        }
 
         // Output results: size of smallest interval for each query (in sorted query order)
         // For queries {1, 2, 3, 6, 7, 8}, output shows the smallest interval size for each
